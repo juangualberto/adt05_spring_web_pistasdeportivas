@@ -1,0 +1,1 @@
+Lee AGENTS.md en la raíz del repositorio y sigue sus instrucciones para la tarea actual. Lee también brain/AGENTS.md para usar la memoria. Si no puedes acceder a él, pide su contenido antes de dar por conocidas las reglas del proyecto.
